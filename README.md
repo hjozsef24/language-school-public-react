@@ -1,8 +1,24 @@
-# React + Vite
+# Language School Public
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A public‑facing frontend for a language school web application, built with React and Vite.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This repository contains the public React client of a language school platform — the part of the app that prospective students see and interact with.
+
+It is structured as a modern, performant frontend with hot‑reloading, client routing, and scalable code organization.
+
+## Features
+
+- **React (with JSX / components)** for UI
+- **Vite** for development and build
+- Clear directory structure for scalable growth
+- ESLint setup for consistent code quality
+
+## Tech stack
+- **React**
+- **JavaScript**
+- **Vite**
+- **SCSS** (OBEM)
+- **ESLint**
+- Standard React tooling
