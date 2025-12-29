@@ -1,0 +1,11 @@
+.level-test-page__wrapper {
+  .language-selector {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+
+    .btn{
+        text-transform: uppercase;
+    }
+  }
+}

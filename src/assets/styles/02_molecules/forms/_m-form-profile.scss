@@ -1,0 +1,17 @@
+.form__profile {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+
+  @include max-width($xl-max) {
+    gap: 0;
+  }
+
+  .input-group {
+    width: calc(50% - 14px);
+
+    @include max-width($xl-max) {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,142 @@
+h1 {
+  font-family: $font-heading;
+  font-size: 64px;
+  line-height: 56px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 48px;
+    line-height: 52px;
+  }
+
+  @include max-width($lg-max) {
+    font-size: 40px;
+    line-height: 44px;
+  }
+}
+
+h2 {
+  font-family: $font-heading;
+  font-size: 48px;
+  line-height: 52px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 40px;
+    line-height: 44px;
+  }
+
+  @include max-width($lg-max) {
+    font-size: 34px;
+    line-height: 36px;
+  }
+}
+
+h3 {
+  font-family: $font-heading;
+  font-size: 38px;
+  line-height: 42px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  @include max-width($lg-max) {
+    font-size: 28px;
+    line-height: 30px;
+  }
+}
+
+h4 {
+  font-family: $font-heading;
+  font-size: 28px;
+  line-height: 32px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  @include max-width($lg-max) {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+h5 {
+  font-family: $font-heading;
+  font-size: 22px;
+  line-height: 24px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+h6 {
+  font-family: $font-heading;
+  font-size: 18px;
+  line-height: 22px;
+  font-style: normal;
+  font-weight: 700;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}
+
+p,
+ul:not(.header__navigation__menu),
+ol,
+pre {
+  font-family: $font-body;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 400;
+  color: $grey900;
+
+  @include max-width($xl-max) {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
+
+s {
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  color: $grey400;
+  font-family: $font-body;
+
+  @include max-width($md-max) {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+strong {
+  font-weight: 700;
+}

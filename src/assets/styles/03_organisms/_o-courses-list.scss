@@ -1,0 +1,14 @@
+.courses-list__wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin: 32px 0;
+
+    .card__general{
+        width: calc(33% - 24px);
+
+        @include max-width($xl-max){
+            width: 100%;
+        }
+    }
+}

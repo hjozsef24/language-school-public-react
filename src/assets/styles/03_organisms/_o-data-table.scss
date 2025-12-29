@@ -1,0 +1,48 @@
+.table-responsive {
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+
+    @include max-width($xl-max) {
+      table-layout: auto;
+    }
+
+    thead {
+      background-color: $primary500;
+
+      tr {
+        th {
+          color: $color-white;
+          font-weight: 700;
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+
+  tr {
+    th,
+    td {
+      padding: 12px;
+      font-family: $font-body;
+      line-height: 1.2;
+      font-size: 16px;
+
+      @include max-width($xl-max) {
+        white-space: nowrap;
+      }
+    }
+  }
+
+  table,
+  th,
+  td {
+    border: 1px solid $grey200;
+  }
+
+  td{
+    vertical-align: middle;
+  }
+}

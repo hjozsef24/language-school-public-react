@@ -1,0 +1,63 @@
+.score-meter {
+  position: relative;
+  width: 350px;
+  height: 175px;
+  overflow: hidden;
+
+  @include max-width($xl-max){
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @include max-width(424px){
+    width: 280px;
+    height: 140px;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: inherit;
+    height: inherit;
+    border: 45px solid rgba(211, 211, 211, 0.3);
+    border-bottom: none;
+    border-top-left-radius: 175px;
+    border-top-right-radius: 175px;
+  }
+  
+  .bar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: inherit;
+    height: inherit;
+    border: 45px solid;
+    border-top: none;
+    border-bottom-left-radius: 175px;
+    border-bottom-right-radius: 175px;
+    transform-origin: 50% 0;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    animation-fill-mode: forwards;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    z-index: 4;
+    border-color: $primary500;
+    animation-name: rotate-one;
+  }
+
+  .result {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    color: $pink500;
+    font-weight: 700;
+  }
+}
+
+@keyframes rotate-one {
+  0% {
+    transform: rotate(0);
+  }
+}

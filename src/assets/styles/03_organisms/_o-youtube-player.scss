@@ -1,0 +1,102 @@
+.youtube-video-player__wrapper {
+  width: 100%;
+
+  .youtube-video-player__inner {
+    @include max-width($xl-max) {
+      width: 100% !important;
+      height: auto !important;
+    }
+
+    > div {
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 16/9;
+      pointer-events: none;
+
+      iframe {
+        width: 300%;
+        height: 100%;
+        margin-left: -100%;
+      }
+    }
+  }
+
+  .youtube-video-player__controls {
+    display: flex;
+    flex-direction: column;
+    max-width: 640px;
+
+    @include max-width($xl-max){
+      max-width: unset;
+    }
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      width: 100%;
+
+      @include max-width($xl-max) {
+        flex-direction: column-reverse;
+        gap: 12px;
+        justify-content: center;
+      }
+
+      .volume {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+
+        img {
+          width: 24px;
+          height: 24px;
+          object-fit: contain;
+          object-position: center;
+        }
+
+        input {
+          width: 100px;
+        }
+      }
+
+      .navigation__buttons {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        margin-left: calc(50% - 208px);
+
+        @include max-width($xl-max) {
+         margin-left: 0;
+         gap: 24px;
+        }
+
+        span {
+          font-family: $font-body;
+        }
+
+        img {
+          width: 24px;
+          height: 24px;
+          object-fit: contain;
+          object-position: center;
+          cursor: pointer;
+        }
+
+        .play-pause {
+          width: 48px;
+          height: 48px;
+          background: #1b8299;
+          padding: 6px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          img {
+            width: 32px;
+            height: 32px;
+          }
+        }
+      }
+    }
+  }
+}

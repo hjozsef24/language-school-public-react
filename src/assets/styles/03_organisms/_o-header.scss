@@ -1,0 +1,107 @@
+header {
+  z-index: 9;
+  position: fixed;
+  top: 0;
+  background-color: $color-white;
+  width: 100%;
+  box-shadow: 0px 8px 8px 0px rgba(0, 35, 48, 0.08);
+
+  .btn--secondary.btn--secondary{
+    padding: 14px 19px;
+  }
+
+  .header__inner {
+    padding: 16px 0;
+    display: flex;
+    align-items: center;
+
+    @include max-width($xl-max) {
+      justify-content: space-between;
+      padding: 16px 0;
+    }
+
+    .header__logo,
+    .header__logo img {
+      height: 60px;
+
+      @include max-width($xl-max) {
+        height: 52px;
+      }
+    }
+
+    .header__navigation {
+      margin-left: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+
+      @include max-width($xl-max) {
+        padding: 16px;
+        flex-direction: column;
+        align-items: flex-end;
+      }
+
+      .menu-item {
+        padding: 8px;
+        text-decoration: none;
+        color: $grey1000;
+        font-family: $font-heading;
+        text-transform: uppercase;
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 700;
+      }
+
+      @include max-width($xl-max) {
+        position: absolute;
+        top: 84px;
+        transform: translateX(100%);
+        left: 0;
+        width: 100vw;
+        height: calc(100vh - 84px);
+        z-index: 999;
+        background: $color-white;
+        transition: all 0.3s ease-in-out;
+      }
+
+      &.is-active {
+        transform: translateX(0);
+      }
+    }
+
+    .header__hamburger {
+      width: 56px;
+      height: 40px;
+      gap: 5px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 100px;
+      background-color: $primary500;
+
+      &.is-active {
+        .header__hamburger--inner {
+          &:first-of-type {
+            transform: translateX(0) translateY(4px) rotate(45deg);
+          }
+
+          &:last-of-type {
+            transform: translateX(0) translateY(-4px) rotate(-45deg);
+            width: 24px;
+          }
+        }
+      }
+
+      .header__hamburger--inner {
+        height: 3px;
+        display: block;
+        border-radius: 3px;
+        background-color: $color-white;
+        transition: all 0.3s ease-in-out;
+        width: 24px;
+      }
+    }
+  }
+}

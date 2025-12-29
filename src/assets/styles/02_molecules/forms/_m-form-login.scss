@@ -1,0 +1,24 @@
+.form__login {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .btn{
+    @include max-width($xl-max){
+        width: 100%;
+    }
+  }
+
+  .secondary-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 32px;
+    gap: 16px;
+
+    @include max-width($xl-max) {
+     flex-direction: column;
+     margin-top: 24px;
+    }
+  }
+}

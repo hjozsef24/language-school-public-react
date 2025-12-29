@@ -1,0 +1,21 @@
+.modal__profile-delete {
+  .modal__general__header {
+    margin-bottom: 32px;
+  }
+
+  p{
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+ .modal__footer{
+    margin-top: 32px;
+    display: flex;
+    gap: 24px;
+
+    .btn{
+        text-transform: uppercase;
+        width: calc(50% - 16px);
+    }
+ }
+}

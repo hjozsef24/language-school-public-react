@@ -1,0 +1,324 @@
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  .disabled,
+  input:disabled {
+    pointer-events: none;
+
+    .helper-text {
+      color: $grey300;
+    }
+
+    input {
+      color: $grey500;
+      border: 2px solid $grey500;
+    }
+  }
+
+  .helper-text {
+    display: none;
+    font-weight: 600;
+    margin: 8px 0 6px 16px;
+    font-size: 14px;
+    line-height: 1.1;
+
+    &.is-error {
+      color: $status-error-color;
+      display: block;
+    }
+  }
+
+  label {
+    font-size: 14px;
+    color: $grey500;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    font-family: $font-body;
+    margin: 0 0 6px 16px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="search"],
+  input[type="password"] {
+    font-family: $font-body;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    padding: 12px 16px;
+    border-radius: 16px;
+    border: 2px solid $grey900;
+    transition: all 0.3s ease-in-out;
+
+    &:not(:placeholder-shown) {
+      color: $grey900;
+    }
+
+    &:active,
+    &:focus,
+    &:focus-visible {
+      border: 2px solid $primary600;
+      outline: $primary600;
+    }
+
+    @include max-width($xl-max) {
+      padding: 14px;
+      border-radius: 20px;
+    }
+
+    @include max-width($md-max) {
+      padding: 10px 12px;
+      border-radius: 20px;
+    }
+
+    &.is-invalid {
+      border: 2px solid $status-error-color;
+    }
+  }
+
+  select {
+    font-family: $font-body;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    padding: 12px 16px;
+    border-radius: 16px;
+    border: 2px solid $grey900;
+    background-color: $color-white;
+    color: $grey900;
+    transition: all 0.3s ease-in-out;
+    appearance: none;
+    background-image: url("#{$imagePath}icons/chevron-down.svg");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px 16px;
+    cursor: pointer;
+
+    &:active,
+    &:focus,
+    &:focus-visible {
+      border: 2px solid $primary600;
+      outline: $primary600;
+    }
+
+    &.is-invalid {
+      border: 2px solid $status-error-color;
+    }
+
+    &:disabled {
+      color: $grey500;
+      border: 2px solid $grey500;
+      background-color: $grey100;
+      cursor: not-allowed;
+    }
+
+    @include max-width($xl-max) {
+      padding: 14px;
+      border-radius: 20px;
+    }
+
+    @include max-width($md-max) {
+      padding: 10px 12px;
+      border-radius: 20px;
+    }
+
+    option {
+      font-family: $font-body;
+      font-size: 16px;
+      font-weight: 600;
+      color: $grey900;
+      background-color: $color-white;
+
+      &:disabled {
+        color: $grey400;
+      }
+    }
+  }
+}
+
+.input-group--checkbox {
+  position: relative;
+
+  &.has-error {
+    .checkmark {
+      border: 2px solid $status-error-color !important;
+    }
+
+    .helper-text {
+      color: $status-error-color;
+      display: block;
+    }
+  }
+
+  .helper-text {
+    display: none;
+  }
+
+  label {
+    display: block;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+
+    p {
+      padding-left: 32px;
+    }
+
+    p,
+    a {
+      font-family: $font-body;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 16px;
+    }
+  }
+
+  input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+
+  .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 24px;
+    width: 24px;
+    background-color: $color-white;
+    border: 2px solid $grey1000;
+    border-radius: 4px;
+
+    &::after {
+      content: url("#{$imagePath}icons/check.svg");
+      position: absolute;
+      display: none;
+      left: 2px;
+      top: 2px;
+    }
+  }
+
+  input:checked ~ .checkmark:after {
+    display: block;
+  }
+}
+
+.input-group--radio {
+  position: relative;
+
+  label {
+    font-size: 16px;
+    color: #808080;
+    line-height: 24px;
+    margin: 0 0 0 24px;
+  }
+
+  input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .checkmark {
+    position: absolute;
+    top: 4px;
+    left: 0;
+    height: 16px;
+    width: 16px;
+    background-color: transparent;
+    border: 2px solid $primary500;
+    border-radius: 50%;
+    transition: all 0.2s ease-in-out;
+    border-radius: 2px solid $color-white;
+  }
+
+  &:hover input ~ .checkmark {
+    background-color: $primary300;
+  }
+
+  input:checked ~ .checkmark {
+    background-color: $primary500;
+  }
+
+  .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+  }
+}
+
+.alert {
+  padding: 16px;
+  border-radius: 12px;
+  color: $grey25;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.1;
+  text-align: center;
+
+  &.alert--error {
+    background-color: $status-error-color;
+  }
+
+  &.alert--success {
+    background-color: $status-success-color;
+  }
+}
+
+input[type="range"] {
+  width: calc(100% - 4px);
+  -webkit-appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  outline: none;
+  margin: 20px 0;
+
+  &::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 4px;
+  }
+
+  &::-moz-range-track {
+    height: 8px;
+    border-radius: 4px;
+  }
+
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: $blue500;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid $blue500;
+    margin-top: -4px;
+    transition: background 0.3s ease;
+  }
+
+  &::-webkit-slider-thumb:hover {
+    background: $blue500;
+  }
+
+  &::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    background: $blue500;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid $blue500;
+    transition: background 0.3s ease;
+  }
+
+  &::-moz-range-thumb:hover {
+    background: $blue500;
+  }
+}

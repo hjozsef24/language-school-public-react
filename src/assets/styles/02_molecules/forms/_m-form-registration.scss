@@ -1,0 +1,29 @@
+.form__registration {
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+  align-items: center;
+
+  .input-group {
+    width: 100%;
+  }
+
+  .secondary-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 32px;
+    gap: 24px;
+    width: 100%;
+
+    @include max-width($xl-max) {
+      margin-top: 24px;
+      gap: 16px;
+    }
+
+    .btn {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,131 @@
+.accordion__wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .accordion {
+    &.is-open {
+      .accordion__header {
+        background-color: $secondary600;
+      }
+
+      .accordion__body {
+        max-height: 1000px;
+        opacity: 1;
+      }
+    }
+
+    .accordion__header {
+      background-color: $secondary500;
+      border-radius: 24px;
+      padding: 24px;
+      transition: all 0.3s ease-in-out;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      @include max-width($xl-max) {
+        padding: 16px 24px;
+      }
+
+      &:hover {
+        background-color: $secondary400;
+      }
+
+      p {
+        font-family: $font-heading;
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 700;
+
+        @include max-width($xl-max) {
+          font-size: 16px;
+        }
+      }
+
+      .accordion__header__indicator {
+        position: relative;
+        width: 24px;
+        height: 24px;
+
+        span:first-of-type {
+          display: block;
+          position: absolute;
+          width: 14px;
+          height: 2px;
+          background: $grey900;
+          left: 50%;
+          top: 50%;
+          transform: translate(-50%, -50%);
+          transition: all 0.3s ease-in-out;
+        }
+
+        span:last-of-type {
+          display: block;
+          position: absolute;
+          width: 2px;
+          height: 14px;
+          background: $grey900;
+          left: 50%;
+          top: 50%;
+          transform: translate(-50%, -50%);
+          transition: all 0.3s ease-in-out;
+        }
+
+        &.is-open {
+          span:last-of-type {
+            transform: translate(-50%, -50%) rotate(-90deg);
+          }
+        }
+      }
+    }
+
+    .accordion__body {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      border-radius: 16px;
+      box-shadow: 0px 24px 24px 0px rgba(0, 35, 48, 0.16);
+      transition: all 0.5s ease-in-out;
+      margin-top: 8px;
+
+      .accordion__body__inner {
+        padding: 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        @include max-width($xl-max) {
+          padding: 24px;
+          gap: 16px;
+        }
+
+        .accordion__body__title {
+          font-size: 20px;
+          line-height: 28px;
+          font-weight: 700;
+          margin-bottom: 4px;
+          font-family: $font-heading;
+          font-size: 18px;
+          line-height: 24px;
+        }
+
+        .accordion__body__link__wrapper {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+
+          .accordion__body__link {
+            font-size: 18px;
+            line-height: 24px;
+            font-weight: 500;
+            text-decoration: none;
+            color: $primary500;
+            font-family: $font-body;
+          }
+        }
+      }
+    }
+  }
+}

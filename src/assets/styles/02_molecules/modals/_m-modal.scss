@@ -1,0 +1,66 @@
+.modal__general {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 590px;
+  box-shadow: 0px 24px 24px 0px #00233029;
+  background-color: $color-white;
+  border-radius: 16px;
+  padding: 40px;
+  z-index: 9;
+
+  @include max-width($xl-max) {
+    width: calc(100vw - 32px);
+    padding: 24px;
+  }
+
+  .modal__general__header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+
+    @include max-width($xl-max) {
+      flex-direction: column-reverse;
+      gap: 12px;
+    }
+
+    h4 {
+      text-align: center;
+    }
+  }
+
+  .modal__general__close {
+    width: 18px;
+    height: 18px;
+    position: relative;
+    margin-left: auto;
+    margin-right: 0;
+    display: block;
+    cursor: pointer;
+  }
+
+  .modal__content {
+    &::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    &::-webkit-scrollbar-button {
+      display: none;
+      height: 0;
+      width: 0;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: #999;
+      border-radius: 4px;
+      border: 2px solid transparent;
+      background-clip: content-box;
+    }
+  }
+}

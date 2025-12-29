@@ -1,0 +1,31 @@
+.pagination__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+
+  @include max-width(339px) {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 14px 19px;
+
+    @include max-width(339px) {
+      padding: 12px 16px;
+    }
+  }
+
+  .pagination__text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    p {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+}

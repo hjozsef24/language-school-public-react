@@ -1,0 +1,55 @@
+.section__public {
+  min-height: calc(100vh - 92px);
+  padding: 64px;
+  display: flex;
+  align-items: center;
+  background-color: $pink500;
+
+  @include max-width($xl-max) {
+    padding: 32px 0;
+  }
+
+  .auth__error {
+    background-color: $status-error-color;
+    padding: 16px;
+    border-radius: 12px;
+    color: $grey25;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.1;
+  }
+
+  .login-page__wrapper,
+  .forgotten-password-page__wrapper,
+  .reset-password-page__wrapper,
+  .registration-page__wrapper,
+  .verification-page__wrapper,
+  .level-test-page__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    background-color: $color-white;
+    border-radius: 24px;
+    padding: 48px 32px;
+
+    @include max-width($xl-max) {
+      padding: 32px 16px;
+    }
+
+    .login-page__title,
+    .forgotten-password-page__title,
+    .reset-password-page__title,
+    .registration-page__title,
+    .level-test-page__title {
+      text-align: center;
+      text-transform: uppercase;
+    }
+  }
+
+  .verification-page__wrapper{
+    .verification-page__info{
+      text-align: center;
+      font-weight: 500;
+    }
+  }
+}

@@ -1,0 +1,96 @@
+// Colors - Default
+$color-white: #FFFFFF;
+$color-black: #1A1A1A;
+$color-darkgrey: #202020;
+$color-lightgrey: #808080;
+
+// Colors - Primary
+$primary100: #FCE4CA;
+$primary200: #FCCC97;
+$primary300: #FCB465;
+$primary400: #FC9C32;
+$primary500: #FC8503;
+$primary600: #CC6C02;
+$primary700: #663601;
+$primary800: #663601;
+$primary900: #331B01;
+
+// Colors - Secondary
+$secondary100: #FFEECC;
+$secondary200: #FFDD99;
+$secondary300: #FFCB66;
+$secondary400: #FFBA33;
+$secondary500: #FFAE0F;
+$secondary600: #CC8B0C;
+$secondary700: #996809;
+$secondary800: #664606;
+$secondary900: #332303;
+
+// Colors - Blue
+$blue100: #96B4BB;
+$blue200: #70ADBB;
+$blue300: #4BA7BB;
+$blue400: #25A0BB;
+$blue500: #219FBB;
+$blue600: #1B8299;
+$blue700: #146273;
+$blue800: #0E414D;
+$blue900: #092B33;
+
+// Colors - Dark Blue
+$darkblue100: #394347;
+$darkblue200: #1C3A47;
+$darkblue300: #1C3A47;
+$darkblue400: #0E3647;
+$darkblue500: #013247;
+$darkblue600: #012D40;
+$darkblue700: #012433;
+$darkblue800: #011B26;
+$darkblue900: #00121A;
+
+// Colors - Pink
+$pink100: #F6C5C5;
+$pink200: #F6ACAC;
+$pink300: #F69494;
+$pink400: #F67B7B;
+$pink500: #F66D6D;
+$pink600: #CC5A5A;
+$pink700: #994444;
+$pink800: #662D2D;
+$pink900: #331717;
+
+$grey25: #F2F2F2;
+$grey50: #E5E5E5;
+$grey100: #D9D9D9;
+$grey200: #CCCCCC;
+$grey300: #B2B2B2;
+$grey400: #999999;
+$grey500: #808080;
+$grey600: #666666;
+$grey700: #4D4D4D;
+$grey800: #333333;
+$grey900: #0D0D0D;
+$grey1000: #00131A;
+
+$status-success-color: #37CA60;
+$status-warning-color: #FFB800;
+$status-error-color: #FF1640;
+
+// Screen sizes
+$sm-min: 576px;
+$md-min: 768px;
+$lg-min: 992px;
+$xl-min: 1200px;
+$xxl-min: 1400px;
+$sm-max: 575px;
+$md-max: 767px;
+$lg-max: 991px;
+$xl-max: 1199px;
+$xxl-max: 1399px;
+
+// Images default path
+$imagePath: '../images/';
+
+// Fonts
+$font-heading: "Syne", sans-serif;
+$font-body: "Anuphan", sans-serif;

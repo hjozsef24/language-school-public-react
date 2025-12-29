@@ -1,0 +1,76 @@
+footer {
+  padding: 56px;
+  background-color: $blue700;
+
+  @include max-width($xl-max) {
+    padding: 40px 64px;
+  }
+
+  @include max-width($md-max) {
+    padding: 40px 16px;
+  }
+
+  .footer__logo {
+    height: 72px;
+    width: fit-content;
+    display: block;
+    margin: 0 auto 40px;
+
+    img {
+      height: 100%;
+      width: auto;
+      margin: 0 auto;
+      display: block;
+    }
+  }
+
+  .footer__navigation__menu {
+    gap: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    @include max-width($xl-max) {
+      flex-direction: column;
+      gap: 12px 0;
+      align-items: center;
+    }
+
+    .menu-item {
+      color: $color-white;
+      text-decoration: none;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 300;
+      line-height: 24px;
+      font-family: $font-heading;
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        color: $primary400;
+      }
+    }
+  }
+
+  .footer__additional {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @include max-width($md-max) {
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .footer__copyright {
+      text-align: center;
+      color: $color-white;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 300;
+      line-height: 24px;
+      font-family: $font-heading;
+    }
+  }
+}

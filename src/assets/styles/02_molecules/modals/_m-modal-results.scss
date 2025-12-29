@@ -1,0 +1,109 @@
+.modal__results {
+  height: calc(100vh - 240px);
+
+  @include max-width($xl-max) {
+    height: calc(100vh - 185px);
+  }
+
+  .modal__content {
+    height: calc(100% - 40px);
+    overflow-y: scroll;
+
+    @include max-width($xl-max) {
+      height: calc(100% - 80px);
+    }
+  }
+
+  .test-results__wrapper {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @include max-width($xl-max) {
+      margin-top: 0;
+    }
+
+    .test-result {
+      position: relative;
+
+      &:not(:last-of-type) {
+        &::after {
+          content: "";
+          width: calc(100% - 32px);
+          height: 1px;
+          background-color: $color-lightgrey;
+          display: block;
+          position: absolute;
+          bottom: -16px;
+          left: 0;
+          opacity: 0.2;
+
+          @include max-width($xl-max) {
+            width: calc(100% - 16px);
+          }
+        }
+      }
+
+      .test-result__question {
+        font-weight: 700;
+        margin-bottom: 8px;
+        font-size: 20px;
+        line-height: 28px;
+      }
+
+      .test-result__answers__wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .test-result__answer {
+          font-size: 18px;
+          line-height: 24px;
+          font-weight: 500;
+          display: flex;
+          align-items: center;
+          gap: 6px;
+
+          &::before {
+            content: "";
+            display: block;
+            width: 18px;
+            height: 18px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+          }
+
+          &:not(.is-correct):not(.is-selected) {
+            &::before {
+              background-image: url("#{$imagePath}empty-checkbox.svg");
+            }
+          }
+
+          &.is-correct {
+            color: $status-success-color;
+
+            &::before {
+              background-image: url("#{$imagePath}checked.svg");
+            }
+          }
+
+          &.is-selected:not(.is-correct) {
+            color: $status-error-color;
+
+            &::before {
+              background-image: url("#{$imagePath}unchecked.svg");
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .loader__wrapper {
+    .loader {
+      margin-top: 64px;
+    }
+  }
+}
